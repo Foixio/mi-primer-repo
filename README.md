@@ -1,6 +1,6 @@
 # Mi Primer Repositorio
 
-Bienvenido a este repositorio de prueva creado para aprender el flujo de trabajo con Git y GitHub.
+Bienvenido a este repositorio de prueba creado para aprender el flujo de trabajo con Git y GitHub.
 
 ## ¿Qué es un Pull Request?
 
